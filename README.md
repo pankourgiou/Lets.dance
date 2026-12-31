@@ -1,0 +1,1 @@
+i painted the 2 guys trying to steal my neighbors the one is similarly looking to the one in the photography, the other one was tall 1,90m maybe weed smokers around Dafny Neos Ioannis Ag. Demetrios, Neos kosmos doing their dirty work.
